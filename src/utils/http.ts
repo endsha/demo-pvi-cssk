@@ -2,12 +2,15 @@ import { Modal } from 'antd';
 
 import i18n from '../i18n';
 import { createApiClient } from './apiClient';
+import { USE_MOCK } from './mock';
 
 export type { ApiFetchOptions } from './apiClient';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
-if (!API_BASE_URL) {
+// Mock không gọi API nên không bắt buộc cấu hình (VD build trên Vercel
+// không có `.env`).
+if (!API_BASE_URL && !USE_MOCK) {
   throw new Error(
     'VITE_API_BASE_URL is not configured. Set it in .env.',
   );
