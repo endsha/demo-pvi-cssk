@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "logoAlt": "PVI"
+  },
+  "breadcrumb": {
+    "home": "Trang chủ"
+  },
+  "session": {
+    "expiredTitle": "Phiên làm việc hết hạn",
+    "expiredMessage": "Vui lòng tải lại trang và thử lại.",
+    "expiredOk": "Đồng ý"
+  },
+  "footer": {
+    "supportOnline": "Hỗ trợ mua online",
+    "supportHours": "(8:30–22:00)",
+    "supportPhone": "028 999 66 995",
+    "cskh247": "CSKH 24/7",
+    "cskhPhone": "1900 54 54 58",
+    "paymentHeading": "Phương thức thanh toán",
+    "paymentAlt": {
+      "mastercard": "Mastercard",
+      "vnpay": "VNPAY",
+      "visa": "Visa",
+      "jcb": "JCB"
+    },
+    "connectHeading": "Kết nối với PVI",
+    "socialAlt": {
+      "facebook": "Facebook PVI Online",
+      "linkedin": "LinkedIn PVI Digital"
+    },
+    "backToTop": "Lên đầu trang",
+    "companyLegal": "TỔNG CÔNG TY BẢO HIỂM PVI - CHI NHÁNH BẢO HIỂM PVI DIGITAL",
+    "companyAddress": "Phòng G08, Tầng 1, Tòa nhà Petrovietnam, Số 1-5 Lê Duẩn, Phường Sài Gòn, TP. Hồ Chí Minh",
+    "notifiedSeal": "Đã thông báo Bộ Công Thương"
+  },
+  "stepper": {
+    "progress": "Bước {{current}}/{{total}}"
+  },
+  "routeError": {
+    "title": "Không tải được trang này",
+    "subtitle": "Có thể do bản cập nhật vừa phát hành. Vui lòng tải lại để lấy phiên bản mới nhất.",
+    "reload": "Tải lại"
+  },
+  "partner": {
+    "channelRequired": "Vui lòng truy cập qua kênh phân phối để đăng ký sản phẩm.",
+    "buyDisabled": "Chưa khả dụng",
+    "viewDetail": "Xem chi tiết"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "subtitle": "Đường dẫn bạn vừa truy cập không tồn tại hoặc đã được di chuyển.",
+    "backHome": "Về trang chủ"
+  }
+}

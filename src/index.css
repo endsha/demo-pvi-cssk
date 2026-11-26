@@ -1,0 +1,131 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* WKWebView/Safari tự phóng to cỡ chữ ("text autosizing") khi thấy khối chữ
+     rộng hơn viewport. Trong webview nhúng trong app đối tác, chính nó làm cỡ
+     chữ to bất thường so với thiết kế — và to không đều, mỗi khối một kiểu.
+     Khoá lại để cỡ chữ đúng thang đã định trong DESIGN.md. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+body {
+  font-family:
+    'Optimistic VF', Montserrat, Helvetica, Arial, 'Noto Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  background: #ffffff;
+  color: #1c2b33;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.5s ease both;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(3deg); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(-2deg); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.35s ease both;
+}
+
+.animate-delay-1 { animation-delay: 0.1s; }
+.animate-delay-2 { animation-delay: 0.2s; }
+.animate-delay-3 { animation-delay: 0.3s; }
+.animate-delay-4 { animation-delay: 0.4s; }
+.animate-delay-5 { animation-delay: 0.5s; }
+.animate-delay-6 { animation-delay: 0.6s; }
+
+.chat-chip {
+  padding: 10px 18px;
+  border-radius: 100px;
+  border: 2px solid #dee3e9;
+  background: #fff;
+  color: #1c2b33;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.chat-chip:hover {
+  border-color: #0064e0;
+  background: #f0f5ff;
+  color: #0064e0;
+  transform: scale(1.03);
+}
+
+.chat-chip:active {
+  transform: scale(0.97);
+}
+
+.chat-chip-add {
+  border-style: dashed;
+  color: #0064e0;
+  border-color: #0064e0;
+}
+
+.chat-chip-selected {
+  border-color: #0064e0;
+  background: #f0f5ff;
+  color: #0064e0;
+  font-weight: 600;
+}

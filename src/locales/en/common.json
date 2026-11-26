@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "logoAlt": "PVI"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "session": {
+    "expiredTitle": "Session expired",
+    "expiredMessage": "Please reload the page and try again.",
+    "expiredOk": "OK"
+  },
+  "footer": {
+    "supportOnline": "Online purchase support",
+    "supportHours": "(8:30 AM – 10:00 PM)",
+    "supportPhone": "028 999 66 995",
+    "cskh247": "Customer care 24/7",
+    "cskhPhone": "1900 54 54 58",
+    "paymentHeading": "Payment methods",
+    "paymentAlt": {
+      "mastercard": "Mastercard",
+      "vnpay": "VNPAY",
+      "visa": "Visa",
+      "jcb": "JCB"
+    },
+    "connectHeading": "Connect with PVI",
+    "socialAlt": {
+      "facebook": "PVI Online on Facebook",
+      "linkedin": "PVI Digital on LinkedIn"
+    },
+    "backToTop": "Back to top",
+    "companyLegal": "PVI INSURANCE CORPORATION - PVI INSURANCE DIGITAL BRANCH",
+    "companyAddress": "Room G08, Floor 1, Petrovietnam Building, No. 1-5 Le Duan, Sai Gon Ward, Ho Chi Minh City",
+    "notifiedSeal": "Notified to the Ministry of Industry and Trade"
+  },
+  "stepper": {
+    "progress": "Step {{current}}/{{total}}"
+  },
+  "routeError": {
+    "title": "Couldn't load this page",
+    "subtitle": "There may be a new release. Please reload to fetch the latest version.",
+    "reload": "Reload"
+  },
+  "partner": {
+    "channelRequired": "Please use your distribution channel to register for this product.",
+    "buyDisabled": "Not available",
+    "viewDetail": "View details"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The URL you visited does not exist or has been moved.",
+    "backHome": "Back to home"
+  }
+}

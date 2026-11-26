@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Yarn Berry (node-modules linker) — commit the release binary, ignore caches/state
+.yarn/*
+!.yarn/releases
+!.yarn/patches
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Claude Code — personal / session state (do not commit)
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/conversations/
+.claude/context/
+.claude/cache/
+.claude/state.db
+
+# Accidental nested clone of this project
+pvi-landingpage-tncc/
+package-lock.json
+
+# Local environment (contains secrets — never commit; use .env.example for the template)
+.env
+.env.local
+.env.*.local
+.env.backup*
